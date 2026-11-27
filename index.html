@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Johan Calvin | IT Specialist & Cloud Support Engineer</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Rajdhani:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050a18;--panel:#0b1530;--line:#1c2f66;--blue:#2d8cff;--red:#ff3b4e;--text:#dce6ff;--mute:#8da0cf}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:500 18px/1.6 Rajdhani,"Segoe UI",sans-serif;
+background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;background-attachment:fixed}
+body:before{content:"";position:fixed;inset:0;background:radial-gradient(circle at 50% 0,rgba(5,10,24,.2),var(--bg) 75%);z-index:-1}
+h1,h2,h3,.logo{font-family:Orbitron,Arial,sans-serif;letter-spacing:.04em}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+nav{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 5vw;background:rgba(5,10,24,.9);border-bottom:2px solid var(--blue);backdrop-filter:blur(6px)}
+.logo{color:var(--blue);font-weight:800}.logo b{color:var(--red)}
+nav ul{display:flex;gap:22px;list-style:none;flex-wrap:wrap}
+nav li a{color:var(--mute)}nav li a:hover{color:var(--red)}
+section{padding:80px 5vw;max-width:1120px;margin:auto}
+h2{font-size:1.6rem;margin-bottom:30px;padding-left:16px;border-left:6px solid var(--red)}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;min-height:86vh}
+.status{display:inline-flex;align-items:center;gap:10px;color:var(--blue);border:1px solid var(--blue);padding:4px 14px;margin-bottom:20px}
+.status i{width:10px;height:10px;border-radius:50%;background:var(--red);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.2}}
+h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.05;font-weight:800}
+h1 span{display:block;color:var(--blue)}
+.role{color:var(--red);font-size:1.2rem;margin:14px 0}
+.hero p{color:var(--mute);max-width:52ch}
+.btns{display:flex;gap:14px;margin-top:28px;flex-wrap:wrap}
+.btn{padding:12px 26px;font:700 .85rem Orbitron,sans-serif;border:2px solid var(--blue);clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px)}
+.btn.fill{background:var(--blue);color:#021030}.btn.red{border-color:var(--red);color:var(--red)}
+.btn:hover{background:var(--red);border-color:var(--red);color:#fff}
+.robot{width:100%;max-width:380px;justify-self:center;filter:drop-shadow(0 0 24px rgba(45,140,255,.45))}
+.eye{transition:transform .08s}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.card{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--blue);padding:24px;position:relative}
+.card:nth-child(even){border-top-color:var(--red)}
+.card h3{font-size:1.05rem;margin-bottom:8px}
+.card p,.card li{color:var(--mute)}
+.card ul{padding-left:18px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tags span{font-size:.8rem;padding:2px 10px;border:1px solid var(--blue);color:var(--blue)}
+.job{display:grid;grid-template-columns:170px 1fr;gap:26px;padding:26px 0;border-bottom:1px dashed var(--line)}
+.job time{color:var(--red);font:600 .85rem Orbitron,sans-serif}
+.job small{display:block;color:var(--mute)}
+.job h3{margin-bottom:6px}
+.job ul{color:var(--mute);padding-left:18px}
+.lab{border-left:4px solid var(--red)}
+.lab .id{color:var(--red);font:600 .8rem Orbitron,sans-serif}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+.cert{border:1px solid var(--blue);padding:18px;background:var(--panel);text-align:center}
+.cert b{display:block;font:800 1.4rem Orbitron,sans-serif;color:var(--blue)}
+.cert:nth-child(even) b{color:var(--red)}
+.cert span{color:var(--mute);font-size:.9rem}
+.contact a{display:block;padding:14px 18px;margin-bottom:12px;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--blue)}
+.contact a:hover{border-left-color:var(--red)}
+footer{text-align:center;padding:30px;color:var(--mute);border-top:2px solid var(--red)}
+@media(max-width:760px){.hero{grid-template-columns:1fr;min-height:auto}.job{grid-template-columns:1fr;gap:6px}nav ul{gap:12px;font-size:.9rem}}
+@media(prefers-reduced-motion:reduce){.status i{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav>
+<a class="logo" href="#top">JOHAN<b>.</b>CALVIN</a>
+<ul><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#labs">Labs</a></li><li><a href="#certs">Certs</a></li><li><a href="#contact">Contact</a></li></ul>
+</nav>
+
+<section class="hero" id="top">
+<div>
+<div class="status"><i></i>Available for hire</div>
+<h1>JOHAN <span>CALVIN</span></h1>
+<p class="role">IT Specialist | Systems, Networks &amp; Cloud</p>
+<p>IT professional in Dubai with hands-on experience in desktop support, system administration, networking and AV systems. I keep systems secure, connected and running, and I build cloud labs on AWS, Azure and GCP.</p>
+<div class="btns"><a class="btn fill" href="#labs">View labs</a><a class="btn red" href="#contact">Get in touch</a></div>
+</div>
+<svg class="robot" viewBox="0 0 300 320" role="img" aria-label="Robot head illustration">
+<line x1="150" y1="20" x2="150" y2="60" stroke="#2d8cff" stroke-width="6"/><circle cx="150" cy="16" r="10" fill="#ff3b4e"/>
+<rect x="50" y="60" width="200" height="170" rx="26" fill="#0b1530" stroke="#2d8cff" stroke-width="5"/>
+<rect x="28" y="115" width="22" height="60" rx="6" fill="#ff3b4e"/><rect x="250" y="115" width="22" height="60" rx="6" fill="#ff3b4e"/>
+<rect x="75" y="95" width="150" height="70" rx="14" fill="#050a18" stroke="#1c2f66" stroke-width="3"/>
+<g class="eye" id="eyeL"><circle cx="115" cy="130" r="20" fill="#2d8cff"/><circle cx="115" cy="130" r="8" fill="#fff"/></g>
+<g class="eye" id="eyeR"><circle cx="185" cy="130" r="20" fill="#ff3b4e"/><circle cx="185" cy="130" r="8" fill="#fff"/></g>
+<path d="M100 200 H200" stroke="#2d8cff" stroke-width="5" stroke-dasharray="10 8"/>
+<rect x="110" y="230" width="80" height="26" fill="#1c2f66"/>
+<rect x="70" y="256" width="160" height="50" rx="12" fill="#0b1530" stroke="#ff3b4e" stroke-width="4"/>
+<circle cx="110" cy="281" r="7" fill="#2d8cff"/><circle cx="150" cy="281" r="7" fill="#ff3b4e"/><circle cx="190" cy="281" r="7" fill="#2d8cff"/>
+</svg>
+</section>
+
+<section id="skills">
+<h2>Core skills</h2>
+<div class="grid">
+<div class="card"><h3>IT support</h3><p>Desktop support, hardware and software troubleshooting, remote support, printers and peripherals.</p><div class="tags"><span>Windows</span><span>Microsoft 365</span><span>Outlook</span><span>Remote support</span></div></div>
+<div class="card"><h3>Systems administration</h3><p>User accounts, access rights, system updates, backups and restores, and virtualization.</p><div class="tags"><span>Active Directory</span><span>DNS</span><span>DHCP</span><span>Backups</span></div></div>
+<div class="card"><h3>Networking</h3><p>Configuring and troubleshooting routers, switches, VLANs, trunking and STP, plus fiber and copper cabling.</p><div class="tags"><span>TCP/IP</span><span>VPN</span><span>VLAN</span><span>STP</span></div></div>
+<div class="card"><h3>Security</h3><p>Antivirus, data protection, port security and firewall configuration.</p><div class="tags"><span>Firewalls</span><span>Port security</span><span>Data protection</span></div></div>
+<div class="card"><h3>Cloud</h3><p>Hands-on labs on AWS, Azure and GCP: virtual machines, tagging, firewall rules and storage access control.</p><div class="tags"><span>AWS</span><span>Azure</span><span>GCP</span><span>AZ-900</span></div></div>
+<div class="card"><h3>AV systems</h3><p>Video conferencing, digital signage, projection and AV-over-IP with multicast and QoS.</p><div class="tags"><span>Dante</span><span>AES67</span><span>NDI</span><span>DSP</span></div></div>
+</div>
+</section>
+
+<section id="experience">
+<h2>Experience</h2>
+<div class="job"><div><time>2025 - 2026</time><small>Dubai, UAE</small></div><div><h3>IT Specialist, TechNest Support Center FZ L.L.C</h3><ul><li>Supported hardware, software and network issues across the organization.</li><li>Managed user accounts, access rights and security permissions.</li><li>Monitored infrastructure for security, performance and uptime.</li><li>Coordinated with vendors on procurement and escalations, and documented procedures.</li></ul></div></div>
+<div class="job"><div><time>2025</time><small>Dubai, UAE</small></div><div><h3>AV Systems Engineer, Higher Colleges of Technology</h3><ul><li>Designed, installed and maintained video conferencing, signage, projection and audio systems.</li><li>Integrated DSPs, control systems, video walls and PTZ cameras.</li><li>Managed AV-over-IP with Dante, AES67 and NDI, including multicast and QoS.</li></ul></div></div>
+<div class="job"><div><time>2025</time><small>Dubai, UAE</small></div><div><h3>VIP Support, Higher Colleges of Technology</h3><ul><li>Gave priority IT support to senior management and executives.</li><li>Resolved Microsoft 365, Outlook, VPN and connectivity issues with minimal disruption.</li></ul></div></div>
+<div class="job"><div><time>2023 - 2024</time><small>Ras Al Khaimah, UAE</small></div><div><h3>Desktop Support Engineer, HashtaqRoyal</h3><ul><li>Installed and configured hardware, software and network printers.</li><li>Managed backups and restores and analyzed system logs for security threats.</li></ul></div></div>
+<div class="job"><div><time>2022 - 2023</time><small>Colombo, Sri Lanka</small></div><div><h3>IT Administrator, Surge Global</h3><ul><li>Migrated servers and applications to cloud environments.</li><li>Configured and maintained routers, switches and firewalls.</li></ul></div></div>
+</section>
+
+<section id="labs">
+<h2>Cloud labs</h2>
+<div class="grid">
+<div class="card lab"><span class="id">LAB 001 | AWS</span><h3>EC2, tagging and S3 lockdown</h3><p>Launched a t2.micro Amazon Linux instance in us-east-1, tagged it Name = WEB-SERVER-001, created an HTTP security group (TCP 80 only) and blocked all public access on S3.</p><div class="tags"><span>EC2</span><span>Security groups</span><span>S3</span><span>Tags</span></div></div>
+<div class="card lab"><span class="id">LAB 002 | AZURE</span><h3>Azure VM and network security</h3><p>Deployed a virtual machine, applied resource tags, restricted inbound traffic with a network security group and secured storage access.</p><div class="tags"><span>Virtual Machine</span><span>NSG</span><span>Storage</span></div></div>
+<div class="card lab"><span class="id">LAB 003 | GCP</span><h3>GCP Compute and firewall rules</h3><p>Created a Compute Engine instance, applied labels, set VPC firewall rules for HTTP and enforced storage bucket access controls.</p><div class="tags"><span>Compute Engine</span><span>VPC firewall</span><span>Cloud Storage</span></div></div>
+</div>
+</section>
+
+<section id="certs">
+<h2>Certifications &amp; education</h2>
+<div class="certs">
+<div class="cert"><b>AZ-900</b><span>Azure Fundamentals</span></div>
+<div class="cert"><b>CCNA</b><span>Cisco</span></div>
+<div class="cert"><b>MCSA</b><span>Microsoft Certified Solutions Associate</span></div>
+<div class="cert"><b>ITIL</b><span>IT service management</span></div>
+</div>
+<p style="margin-top:26px;color:var(--mute)">BSc (Hons) Network and Cybersecurity, University of Wolverhampton. Languages: English (fluent), Tamil (native), Sinhala (intermediate), Malayalam (basic), German (beginner).</p>
+</section>
+
+<section id="contact" class="contact">
+<h2>Contact</h2>
+<p style="color:var(--mute);margin-bottom:20px">Open to IT support, systems and cloud roles in Dubai, UAE.</p>
+<a href="mailto:johancalvin490@gmail.com">Email: johancalvin490@gmail.com</a>
+<a href="tel:+971504919593">Phone: +971 50 491 9593</a>
+<a href="#top">Location: Al Khail Gate, Dubai, UAE</a>
+</section>
+
+<footer>&copy; 2026 Johan Calvin. IT Specialist, Dubai.</footer>
+
+<script>
+(function(){
+var eyes=[document.getElementById("eyeL"),document.getElementById("eyeR")];
+document.addEventListener("mousemove",function(e){
+var x=(e.clientX/window.innerWidth-.5)*14,y=(e.clientY/window.innerHeight-.5)*10;
+eyes.forEach(function(el){el.style.transform="translate("+x+"px,"+y+"px)"});
+});
+})();
+</script>
+</body>
+</html>
